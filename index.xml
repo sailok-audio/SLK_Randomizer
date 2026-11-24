@@ -1,0 +1,42 @@
+<?xml version="1.0" encoding="utf-8"?>
+<index version="1" name="SLK Scripts">
+  <category name="SLK_Randomizer">
+    <reapack name="SLK_Randomizer.lua" type="script" desc="SLK_Randomizer - randomize the parameters of the focused track FX">
+      <metadata>
+        <link rel="website">https://github.com/sailok-audio/SLK_Randomizer</link>
+        <description><![CDATA[{\rtf1\ansi\ansicpg1252\deff0{\fonttbl{\f0\fswiss Helvetica;}}\f0\fs20 {\b\fs28 SLK_Randomizer}\par\par Randomizes the parameters of the track FX that has the focus. Every parameter is a chip in ALLOW or BLOCK (nothing is allowed by default): double-click or drag the chips, or switch LEARN on and move the controls in the plugin window. RANGE bounds where values may land, WIDTH says how far one roll may move them; RANDOMIZE moves every allowed parameter, MUTATE some of them, the dice of the ALLOW header the selected chips only. Freeze keeps a parameter still, each chip can have its own RANGE / WIDTH, and a table view lists everything with sliders. Presets and a Default per plugin, REAPER undo for every change.\par\par Requires the ReaImGui extension (ReaTeam Extensions repository in ReaPack). Optional: js_ReaScriptAPI (system Save dialog for the presets).\par}]]></description>
+      </metadata>
+      <version name="1.0.0" author="sailok" time="2026-11-24T06:32:14Z">
+        <changelog><![CDATA[First public release (the tool was called FX Randomizer while in development).]]></changelog>
+        <source main="main">https://github.com/sailok-audio/SLK_Randomizer/raw/main/SLK_Randomizer/SLK_Randomizer.lua</source>
+        <source file="lib/FXR/FXRConfig.lua">https://github.com/sailok-audio/SLK_Randomizer/raw/main/SLK_Randomizer/lib/FXR/FXRConfig.lua</source>
+        <source file="lib/FXR/FXREngine.lua">https://github.com/sailok-audio/SLK_Randomizer/raw/main/SLK_Randomizer/lib/FXR/FXREngine.lua</source>
+        <source file="lib/FXR/FXRLearn.lua">https://github.com/sailok-audio/SLK_Randomizer/raw/main/SLK_Randomizer/lib/FXR/FXRLearn.lua</source>
+        <source file="lib/FXR/FXRQualify.lua">https://github.com/sailok-audio/SLK_Randomizer/raw/main/SLK_Randomizer/lib/FXR/FXRQualify.lua</source>
+        <source file="lib/FXR/FXRRules.lua">https://github.com/sailok-audio/SLK_Randomizer/raw/main/SLK_Randomizer/lib/FXR/FXRRules.lua</source>
+        <source file="lib/FXR/FXRScan.lua">https://github.com/sailok-audio/SLK_Randomizer/raw/main/SLK_Randomizer/lib/FXR/FXRScan.lua</source>
+        <source file="lib/FXR/FXRSig.lua">https://github.com/sailok-audio/SLK_Randomizer/raw/main/SLK_Randomizer/lib/FXR/FXRSig.lua</source>
+        <source file="lib/FXR/FXRState.lua">https://github.com/sailok-audio/SLK_Randomizer/raw/main/SLK_Randomizer/lib/FXR/FXRState.lua</source>
+        <source file="lib/FXR/FXRStore.lua">https://github.com/sailok-audio/SLK_Randomizer/raw/main/SLK_Randomizer/lib/FXR/FXRStore.lua</source>
+        <source file="lib/FXR/FXRTagger.lua">https://github.com/sailok-audio/SLK_Randomizer/raw/main/SLK_Randomizer/lib/FXR/FXRTagger.lua</source>
+        <source file="lib/UI/FXRAdvanced.lua">https://github.com/sailok-audio/SLK_Randomizer/raw/main/SLK_Randomizer/lib/UI/FXRAdvanced.lua</source>
+        <source file="lib/UI/FXRPanel.lua">https://github.com/sailok-audio/SLK_Randomizer/raw/main/SLK_Randomizer/lib/UI/FXRPanel.lua</source>
+        <source file="lib/UI/FXRParamChips.lua">https://github.com/sailok-audio/SLK_Randomizer/raw/main/SLK_Randomizer/lib/UI/FXRParamChips.lua</source>
+        <source file="lib/UI/FXRPresetBar.lua">https://github.com/sailok-audio/SLK_Randomizer/raw/main/SLK_Randomizer/lib/UI/FXRPresetBar.lua</source>
+        <source file="lib/UI/FXRSummary.lua">https://github.com/sailok-audio/SLK_Randomizer/raw/main/SLK_Randomizer/lib/UI/FXRSummary.lua</source>
+        <source file="lib/CommonFunction/Logger.lua">https://github.com/sailok-audio/SLK_Randomizer/raw/main/SLK_Randomizer/lib/CommonFunction/Logger.lua</source>
+        <source file="lib/CommonFunction/UI/Anim.lua">https://github.com/sailok-audio/SLK_Randomizer/raw/main/SLK_Randomizer/lib/CommonFunction/UI/Anim.lua</source>
+        <source file="lib/CommonFunction/UI/Slider.lua">https://github.com/sailok-audio/SLK_Randomizer/raw/main/SLK_Randomizer/lib/CommonFunction/UI/Slider.lua</source>
+        <source file="lib/CommonFunction/UI/StandaloneWindow.lua">https://github.com/sailok-audio/SLK_Randomizer/raw/main/SLK_Randomizer/lib/CommonFunction/UI/StandaloneWindow.lua</source>
+        <source file="lib/CommonFunction/UI/Theme.lua">https://github.com/sailok-audio/SLK_Randomizer/raw/main/SLK_Randomizer/lib/CommonFunction/UI/Theme.lua</source>
+        <source file="lib/CommonFunction/UI/TitleBar.lua">https://github.com/sailok-audio/SLK_Randomizer/raw/main/SLK_Randomizer/lib/CommonFunction/UI/TitleBar.lua</source>
+        <source file="lib/CommonFunction/UI/Toggle.lua">https://github.com/sailok-audio/SLK_Randomizer/raw/main/SLK_Randomizer/lib/CommonFunction/UI/Toggle.lua</source>
+        <source file="lib/CommonFunction/UI/Widgets.lua">https://github.com/sailok-audio/SLK_Randomizer/raw/main/SLK_Randomizer/lib/CommonFunction/UI/Widgets.lua</source>
+      </version>
+    </reapack>
+  </category>
+  <metadata>
+    <link rel="website">https://github.com/sailok-audio/SLK_Randomizer</link>
+    <description><![CDATA[{\rtf1\ansi\ansicpg1252\deff0{\fonttbl{\f0\fswiss Helvetica;}}\f0\fs20 SLK_Randomizer - randomize the parameters of the focused track FX\par\par {\b\fs28 SLK_Randomizer}\par\par Randomizes the parameters of the track FX that has the focus. Every parameter is a chip in ALLOW or BLOCK (nothing is allowed by default): double-click or drag the chips, or switch LEARN on and move the controls in the plugin window. RANGE bounds where values may land, WIDTH says how far one roll may move them; RANDOMIZE moves every allowed parameter, MUTATE some of them, the dice of the ALLOW header the selected chips only. Freeze keeps a parameter still, each chip can have its own RANGE / WIDTH, and a table view lists everything with sliders. Presets and a Default per plugin, REAPER undo for every change.\par\par Requires the ReaImGui extension (ReaTeam Extensions repository in ReaPack). Optional: js_ReaScriptAPI (system Save dialog for the presets).\par}]]></description>
+  </metadata>
+</index>

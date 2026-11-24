@@ -1,0 +1,4 @@
+* text=auto
+*.lua text
+*.md text
+*.xml text

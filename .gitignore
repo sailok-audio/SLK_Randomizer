@@ -1,0 +1,6 @@
+# data the tool writes next to its script (profiles, presets, logs): never part of the repository
+SLK_Randomizer/FXRProfiles/
+SLK_Randomizer/FXRPresets/
+*.log
+*.tmp
+*.bak
